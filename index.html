@@ -1,0 +1,526 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md.Fathima Samreen | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #080b14;
+            color: #ffffff;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        /* NAVBAR */
+        header {
+            background: #101625;
+            padding: 20px 8%;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #252d40;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            color: #8b7cff;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav ul li a:hover {
+            color: #40d6c5;
+        }
+
+        /* HOME */
+        .home {
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            padding: 60px 10%;
+        }
+
+        .home-content h3 {
+            color: #40d6c5;
+            font-size: 22px;
+        }
+
+        .home-content h1 {
+            font-size: 48px;
+            margin: 15px 0;
+        }
+
+        .home-content span {
+            color: #8b7cff;
+        }
+
+        .home-content p {
+            color: #b0b8ca;
+            max-width: 650px;
+            font-size: 18px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 25px;
+            background: #8b7cff;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+
+        .btn:hover {
+            background: #40d6c5;
+            color: black;
+        }
+
+        /* COMMON SECTION */
+        section {
+            padding: 75px 10%;
+        }
+
+        .heading {
+            text-align: center;
+            font-size: 35px;
+            margin-bottom: 35px;
+        }
+
+        .heading span {
+            color: #8b7cff;
+        }
+
+        /* ABOUT */
+        .about p {
+            text-align: center;
+            color: #b0b8ca;
+            max-width: 850px;
+            margin: auto;
+            font-size: 17px;
+        }
+
+        /* SKILLS */
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .skill-box {
+            background: #141d30;
+            padding: 25px;
+            text-align: center;
+            border-radius: 12px;
+            border: 1px solid #29334b;
+            transition: 0.3s;
+        }
+
+        .skill-box:hover {
+            transform: translateY(-8px);
+            border-color: #8b7cff;
+        }
+
+        /* PROJECTS */
+        .projects-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .project-box {
+            background: #141d30;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #29334b;
+        }
+
+        .project-box h3 {
+            color: #40d6c5;
+            margin-bottom: 12px;
+        }
+
+        .project-box p {
+            color: #b0b8ca;
+        }
+
+        /* EXPERIENCE */
+        .experience-box {
+            background: #141d30;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            border-left: 4px solid #8b7cff;
+        }
+
+        .experience-box h3 {
+            color: #40d6c5;
+        }
+
+        .experience-box p {
+            color: #b0b8ca;
+        }
+
+        /* EDUCATION */
+        .education-box {
+            background: #141d30;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .education-box h3 {
+            color: #40d6c5;
+        }
+
+        /* CONTACT */
+        .contact-info {
+            text-align: center;
+            color: #b0b8ca;
+        }
+
+        .contact-info p {
+            margin: 12px;
+        }
+
+        .contact-info a {
+            color: #40d6c5;
+            text-decoration: none;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #101625;
+            padding: 20px;
+            text-align: center;
+            color: #b0b8ca;
+        }
+
+        /* RESPONSIVE */
+        @media(max-width: 800px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .skills-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .projects-container {
+                grid-template-columns: 1fr;
+            }
+
+            .home-content h1 {
+                font-size: 36px;
+            }
+        }
+
+        @media(max-width: 450px) {
+            .skills-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav>
+            <h2>Md Fathima Samreen</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HOME -->
+    <section class="home" id="home">
+
+        <div class="home-content">
+
+            <h3>Hello, I'm</h3>
+
+            <h1>Md. Fathima <span>Samreen</span></h1>
+
+            <h3>Aspiring Software Developer</h3>
+
+            <p>
+                I am a Computer Science postgraduate passionate about
+                software development, Python programming, data analytics
+                and emerging technologies.
+                Currently learning Generative AI, Agentic AI and
+                Python Full Stack Development.
+            </p>
+
+            <a href="#contact" class="btn">Contact Me</a>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+
+        <h2 class="heading">About <span>Me</span></h2>
+
+        <p>
+            I am Md. Fathima Samreen, a Master's graduate in Computer
+            Science with First Class with Distinction and a CGPA of 8.76.
+
+            I have practical experience in Python, Django, HTML, CSS,
+            JavaScript, Flutter and Firebase through internships
+            and academic projects.
+
+            I enjoy learning new technologies, solving problems
+            and developing practical applications.
+
+            Currently, I am pursuing Generative AI, Agentic AI
+            and Python Full Stack training in Hyderabad.
+        </p>
+
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+
+        <h2 class="heading">My <span>Skills</span></h2>
+
+        <div class="skills-container">
+
+            <div class="skill-box">Python</div>
+            <div class="skill-box">HTML</div>
+            <div class="skill-box">CSS</div>
+            <div class="skill-box">Communication</div>
+            <div class="skill-box">Analytical Thinking</div>
+            <div class="skill-box">Teamwork</div>
+            
+
+        </div>
+
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+
+        <h2 class="heading">My <span>Projects</span></h2>
+
+        <div class="projects-container">
+
+            <div class="project-box">
+
+                <h3>1. Stream Lite</h3>
+
+                <p>
+                    Real-time Anomaly Detection and Visualization
+                    for Business Intelligence.
+
+                    Developed using Python, Pandas, Scikit-learn,
+                    Isolation Forest, Streamlit and Plotly.
+
+                    The project identifies unusual patterns
+                    in store sales data and visualizes anomalies.
+                </p>
+
+            </div>
+
+            <div class="project-box">
+
+                <h3>2. Faculty Leave Management System</h3>
+
+                <p>
+                    Developed a web-based application to manage
+                    faculty leave requests.
+
+                    Technologies used: Python, Django, HTML,
+                    CSS, JavaScript and MySQL.
+
+                    Implemented CRUD operations, authentication
+                    and database management.
+                </p>
+
+            </div>
+
+            <div class="project-box">
+
+                <h3>3. Workout Tracking Application</h3>
+
+                <p>
+                    Contributed to a mobile application for
+                    workout tracking and user profiles.
+
+                    Technologies used: Flutter, Dart,
+                    Firebase Authentication, Firestore
+                    and Firebase Storage.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+
+        <h2 class="heading">Internship <span>Experience</span></h2>
+
+        <div class="experience-box">
+
+            <h3>Python / Django Development Intern</h3>
+
+            <h4>Codegnan IT Solutions Pvt. Ltd.</h4>
+
+            <p>February 2024 – May 2024 | Vijayawada</p>
+
+            <p>
+                Worked with Python, Django, HTML, CSS,
+                JavaScript, Bootstrap and MySQL.
+
+                Gained practical experience in CRUD operations,
+                REST APIs, authentication, debugging and testing.
+            </p>
+
+        </div>
+
+        <div class="experience-box">
+
+            <h3>Flutter Developer Intern</h3>
+
+            <h4>DataValley</h4>
+
+            <p>
+                Worked with Flutter, Dart and Firebase services
+                to develop mobile application features,
+                user profiles and workout tracking.
+            </p>
+
+        </div>
+
+        <div class="experience-box">
+
+            <h3>Current Training</h3>
+
+            <h4>Naresh IT, Hyderabad</h4>
+
+            <p>
+                Generative AI, Agentic AI and Python Full Stack Development.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+
+        <h2 class="heading">Education & <span>Certifications</span></h2>
+
+        <div class="education-box">
+
+            <h3>Master's Degree in Computer Science</h3>
+
+            <p>First Class with Distinction</p>
+
+            <p>CGPA: 8.76</p>
+
+            <br>
+
+            <h3>Certifications</h3>
+
+            <p>Celonis Foundation - Execution Management
+            and Process Mining</p>
+
+            <p>MS Office, Excel and PowerPoint</p>
+
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+
+        <h2 class="heading">Contact <span>Me</span></h2>
+
+        <div class="contact-info">
+
+            <p>Email:
+                <a href="mdsamreen0227@gmail.com">
+                    mdsamreen0227@gmail.com
+                </a>
+            </p>
+
+            <p>LinkedIn:
+                <a href="https://www.linkedin.com/" target="_blank">
+                    www.linkedin.com/in/fathima-samreen-a03428295
+                </a>
+            </p>
+
+            <p>GitHub:
+                <a href="https://github.com/" target="_blank">
+                    My GitHub Profile
+                </a>
+            </p>
+
+            <p>Location: Hyderabad, Telangana, India</p>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © 2026 Md. Fathima Samreen.
+            All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <script>
+
+        // Display a welcome message in browser console
+        console.log("Welcome to Samreen's Portfolio!");
+
+    </script>
+
+</body>
+</html>
